@@ -348,7 +348,7 @@ These are documented as future enhancements in the README.md.
 
 1. **Existing Code**:
    - `BasicKeyword.java` from [SharpCommunicator](https://github.com/tinue/sharp-pocket-computer/SharpCommunicator)
-   - `SharpPc1500BasicKeywords.java` from [SharpBasicReference](https://github.com/tinue/SharpBasicReference)
+   - `SharpPc1500BasicKeywords.java` from [Sharp-BASIC-Ref](https://github.com/tinue/Sharp-BASIC-Ref)
 
 2. **Documentation**:
    - IntelliJ Custom Language Support Guide
