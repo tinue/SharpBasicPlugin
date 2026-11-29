@@ -1,5 +1,7 @@
 # Sharp PC-1500 BASIC IntelliJ Plugin
 
+> **Note:** This project is no longer developed or maintained. The repository is archived and kept for reference only.
+
 An IntelliJ IDEA plugin providing language support for Sharp PC-1500 BASIC, a vintage programming language from the 1980s Sharp pocket computer.
 
 ## Features
